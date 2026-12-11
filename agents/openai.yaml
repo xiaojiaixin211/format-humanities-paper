@@ -1,0 +1,7 @@
+interface:
+  display_name: "文科作业与论文排版"
+  short_description: "按老师要求和附件12的文科规范排版课程作业与毕业论文，生成黑字打印稿"
+  default_prompt: "请用 $format-humanities-paper 帮我把这份课程作业排成可打印的 Word 稿。"
+policy:
+  products: [chatgpt, codex, api, atlas]
+  allow_implicit_invocation: true
